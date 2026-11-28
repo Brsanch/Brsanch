@@ -20,8 +20,8 @@ Research in singular self-similar blowup for nonlocal fluid equations, exact alg
   A computer-assisted proof of a self-similar blow-up profile and its linear stability for a one-dimensional fluid model at exponent $\alpha = 1/4$.  
   [Code & Manuscript](https://github.com/Brsanch/hqsw-halfplane-cap) · DOI [10.5281/zenodo.24634322](https://doi.org/10.5281/zenodo.24634322)
 
-- **Stability Spectra and Nonlinear Co-Moving Bootstrap for the Singular Self-Similar Profile of the 1D Hou–Luo Model** (*Preprint*, 2026)  
-  Edge-resolved moving-frame stability spectra, exact Mellin conjugation to damped transport, and nonlinear co-moving bootstrap for the singular $(X - 1)^{-1/2}$ 1D Hou–Luo blowup profile.  
+- **Linear Spectral Theory and Conditional Nonlinear Stability of the Singular Self-Similar Profile of the 1D Hou–Luo Model** (*Preprint*, 2026)  
+  Exact Mellin conjugation of the linearization at the singular Chen–Huang–Li profile to the transport–damping operator $-2\partial_z - e^{-z/2}$, giving an explicit semigroup and spectrum, and nonlinear stability in a restricted class (pure-step perturbations, pinned support edge, small data, one real condition). Perturbations of $\Theta$ or of the support, and smooth data, remain open.  
   [Code & Manuscript](https://github.com/Brsanch/singular-blowup-1d)
 
 - **Existence and Sporadic Non-GRS Construction of $\mathbb{F}_{16}$- and $\mathbb{F}_4$-Linear Ququart Quantum MDS Codes** (*Preprint*, 2026)  
