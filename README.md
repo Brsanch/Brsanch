@@ -10,7 +10,7 @@ Research in singular self-similar blowup for nonlocal fluid equations, exact alg
 
 ### Selected Manuscripts & Publications
 
-- **Algebraic Gram Feasibility and Spectral Branch-and-Bound for the Hadamard Maximal Determinant Problem** (*Submitted to Designs, Codes and Cryptography*, 2026)  
+- **Algebraic Gram Feasibility and Spectral Branch-and-Bound for the Hadamard Maximal Determinant Problem** (*Preprint*, 2026)  
   Infinite-family Gram obstruction for $n = 4k + 2 \ge 10$, upper bounds below Ehlich–Wojtas for all exceptional $n \equiv 2 \pmod 4 \le 100$, the full integer-step bound $D(34) < 65 \cdot 32^{16}$, and exact algebraic closures at $n = 29$ and $n = 33$.  
   [Code & Manuscript](https://github.com/Brsanch/hadamard-maxdet)
 
@@ -22,13 +22,21 @@ Research in singular self-similar blowup for nonlocal fluid equations, exact alg
   Exact spanning-tree H-core diameter bound over $\mathbb{Z}^2$ and independent multi-solver (CP-SAT, HiGHS, PicoSAT, CaDiCaL) DRAT/LRAT certification establishing unconditional optimality for canonical 2D HP benchmarks S5–S9, including $C^*(\mathrm{S6}) = 19$.  
   [Code & Manuscript](https://github.com/Brsanch/hp-folding)
 
-- **Linear Stability, Exact Mellin Conjugation, and Nonlinear Stability of Singular Self-Similar Profiles in the Generalized Constantin–Lax–Majda Model** (*Submitted to Journal of Differential Equations*, 2026)  
+- **Linear Stability, Exact Mellin Conjugation, and Nonlinear Stability of Singular Self-Similar Profiles in the Generalized Constantin–Lax–Majda Model** (*Submitted to Physica D: Nonlinear Phenomena*, 2026)  
   Exact Mellin stability spectra across $a < 0$, a second singular self-similar family intersecting Branch I transcritically at $a = -1$, exact two-Gamma conjugation, weighted Sobolev nonlinear stability from non-analytic data, and WENO5 dynamic-rescaling simulations.  
   [Code & Manuscript](https://github.com/Brsanch/gclm-singular-stability)
 
-- **Stability Spectra and Nonlinear Co-Moving Bootstrap for the Singular Self-Similar Profile of the 1D Hou–Luo Model** (*Submitted to Journal of Nonlinear Science*, 2026)  
+- **Stability Spectra and Nonlinear Co-Moving Bootstrap for the Singular Self-Similar Profile of the 1D Hou–Luo Model** (*Preprint*, 2026)  
   Edge-resolved moving-frame stability spectra, exact Mellin conjugation to damped transport, and nonlinear co-moving bootstrap for the singular $(X - 1)^{-1/2}$ 1D Hou–Luo blowup profile.  
   [Code & Manuscript](https://github.com/Brsanch/singular-blowup-1d)
+
+- **Exact Bounds and Graph-State Constructions for Qutrit Stabilizer Codes and Stabilizer Absolutely Maximally Entangled States** (*Submitted to IEEE Transactions on Information Theory*, 2026)  
+  No $[[11, 2, 5]]_3$ stabilizer code exists; no stabilizer $\mathrm{AME}(15, 3)$ state ($[[15, 0, 8]]_3$ code) exists, so with prior results a stabilizer $\mathrm{AME}(n, 3)$ state exists iff $n \in \{2, 3, 4, 5, 6, 7, 9, 10\}$; two local-Clifford-inequivalent $[[15, 0, 7]]_3$ graph states. All 164 archived CNF+LRAT proofs are checked by `lrat-check` and the formally verified checker `cake_lpr`.  
+  [Code & Certificates](https://github.com/Brsanch/qutrit-stabilizer-ame)
+
+- **Existence and Sporadic Non-GRS Construction of $\mathbb{F}_{16}$- and $\mathbb{F}_4$-Linear Ququart Quantum MDS Codes** (*Preprint*, 2026)  
+  Explicit non-GRS $[[11, 3, 5]]_4$ quantum MDS code (raising the $[[11, 3]]_4$ table entry from distance $4$ to the optimal $5$), nonexistence of $[[10, 2, 5]]_4$ among $\mathbb{F}_{16}$-linear and $\mathbb{F}_4$-linear codes, and resolution of all $29$ Singleton-admissible ququart QMDS parameters with $5 \le d \le 9$ and $9 \le n \le 17$ within those linear classes, with SAT/LRAT certificates checked by `lrat-check` and `cake_lpr`.  
+  [Code & Certificates](https://github.com/Brsanch/ququad-qmds-classification)
 
 - **Contrastive Pretraining Teaches Format Generation, Not Behavioral Knowledge** (*Proceedings of the 1st Conference For AI Scientists, CAISc 2026*)  
   Contrastive pairs in 5% of training blocks (0.11% of tokens) break the free-generation behavioral bottleneck in small language models, outperforming 5× larger vanilla models on bias and sycophancy via format enablement rather than new factual storage.  
