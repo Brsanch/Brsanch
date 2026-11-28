@@ -4,6 +4,8 @@ Independent Researcher · Applied PDEs, Combinatorial Optimization, Computer-Ass
 
 ORCID: [0009-0000-6080-5407](https://orcid.org/0009-0000-6080-5407)
 
+**Results, with how each was checked and how to check it yourself:** <https://brsanch.github.io>
+
 Research in singular self-similar blowup for nonlocal fluid equations, exact algebraic and spectral bounds in combinatorics, computer-assisted proofs with interval/ball arithmetic and SAT/CP-SAT certification, and mechanistic evaluation of language model behavior.
 
 ---
