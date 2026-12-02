@@ -34,7 +34,7 @@ Research in singular self-similar blowup for nonlocal fluid equations, exact alg
   Exact spanning-tree H-core diameter bound over $\mathbb{Z}^2$ and independent multi-solver (CP-SAT, HiGHS, PicoSAT, CaDiCaL) DRAT/LRAT certification establishing unconditional optimality for canonical 2D HP benchmarks S5–S9, including $C^*(\mathrm{S6}) = 19$.  
   [Code & Manuscript](https://github.com/Brsanch/hp-folding)
 
-- **Exact Bounds and Graph-State Constructions for Qutrit Stabilizer Codes and Stabilizer AME States** (*Under review*, 2026)  
+- **Exact Bounds and Graph-State Constructions for Qutrit Stabilizer Codes and Stabilizer AME States** (*Preprint*, 2026)  
   No $[[11, 2, 5]]_3$ stabilizer code exists; no stabilizer $\mathrm{AME}(15, 3)$ state ($[[15, 0, 8]]_3$ code) exists, so with prior results a stabilizer $\mathrm{AME}(n, 3)$ state exists iff $n \in \{2, 3, 4, 5, 6, 7, 9, 10\}$; two local-Clifford-inequivalent $[[15, 0, 7]]_3$ graph states. All 164 archived CNF+LRAT proofs are checked by `lrat-check` and the formally verified checker `cake_lpr`.  
   [Code & Certificates](https://github.com/Brsanch/qutrit-stabilizer-ame)
 
