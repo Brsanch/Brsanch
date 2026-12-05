@@ -22,7 +22,7 @@ Research in singular self-similar blowup for nonlocal fluid equations, exact alg
   A computer-assisted proof of a self-similar blow-up profile and its linear stability for a one-dimensional fluid model at exponent $\alpha = 1/4$.  
   [Code & Manuscript](https://github.com/Brsanch/hqsw-halfplane-cap) · DOI [10.5281/zenodo.24640947](https://doi.org/10.5281/zenodo.24640947)
 
-- **Computer-Assisted Enclosures for the Critical 1D Generalized SQG Profile and Algebraic Compactification for Half-Plane Profiles** (*Submitted*, 2026)  
+- **Computer-Assisted Enclosures for the Critical 1D Generalized SQG Profile and Algebraic Compactification for Half-Plane Profiles** (*Preprint*, 2026)  
   60-digit interval- and FLINT/Arb ball-arithmetic computer-assisted proof of local uniqueness, support-radius enclosure $L^*(1/2) \in [14.30328480,\, 14.30329784]$, global positivity on $[0, 1)$, and leading eigenvalue enclosure for the critical $\alpha = 1/2$ 1D gSQG profile, together with algebraic compactification for half-plane profiles.  
   [Code & Manuscript](https://github.com/Brsanch/sqg-selfsimilar-cap)
 
