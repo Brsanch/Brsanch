@@ -16,6 +16,10 @@ Research in singular self-similar blowup for nonlocal fluid equations, exact alg
 
 [Selected coding theory and finite geometry preprints](https://brsanch.github.io/publications/) · Manuscripts, abstracts and verification code
 
+- **Sharp Wedge–Herglotz Inequalities, Carleson Quadratic Damping, and Structural Identities for the 1D Viscous Hou–Luo System** (*Preprint. Not peer reviewed.*, 2026)  
+  Purely analytic harmonic-analysis inequalities for $W_\alpha = S - \alpha f$ (sharp weak-$L^1$ law, sharp global Cauchy–Wedge $L^{4/3}$ inequality, Wedge–Herglotz Morrey, $\mathrm{BMO}$-to-$L^{4/3}$, and Shock-2 reference envelope), sharp pointwise Littlewood–Paley and single-interval Carleson–$Q(f)$ oscillation bounds ($C_0 < 67$), zero-flux traveling-wave integrating factor and conditional asymptotics, pathwise viscosity-free stochastic-Lagrangian representation, weighted Sobolev local well-posedness, and analytic obstructions to five auxiliary closure mechanisms. All PDE proofs are handwritten with 19 extracted scalar lemmas checked in Lean 4; the finite-horizon quarter-power concentration problem remains open.  
+  [Code & Manuscript](https://github.com/Brsanch/hl1d-wedge-carleson) · [Result Page](https://brsanch.github.io/results/hl1d-wedge-carleson/) · DOI [10.5281/zenodo.25506448](https://doi.org/10.5281/zenodo.25506448)
+
 - **Algebraic Gram Feasibility and Spectral Branch-and-Bound for the Hadamard Maximal Determinant Problem** (*Preprint*, 2026)  
   Infinite-family Gram obstruction for $n = 4k + 2 \ge 10$, upper bounds below Ehlich–Wojtas for all exceptional $n \equiv 2 \pmod 4 \le 100$, the full integer-step bound $D(34) < 65 \cdot 32^{16}$, and exact algebraic closures at $n = 29$ and $n = 33$.  
   [Code & Manuscript](https://github.com/Brsanch/hadamard-maxdet) · DOI [10.5281/zenodo.24655333](https://doi.org/10.5281/zenodo.24655333)
